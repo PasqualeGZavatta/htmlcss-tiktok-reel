@@ -17,8 +17,13 @@ video {
 	object-fit: cover;
 }
 
+i {
+	font-size: 20px;
+}
+
 .reel-page {
-	height: 100vh; /* ti incuriosisce? */
+	height: 100vh;
+	/* ti incuriosisce? */
 	max-width: 512px;
 	min-width: 400px;
 	position: relative;
@@ -26,15 +31,47 @@ video {
 
 .reel-header {
 	position: absolute;
+
+	display: flex;
 	align-items: center;
-	justify-content: space-between;
+
 	top: 0;
 	left: 0;
 	right: 0;
 
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
+	color: white;
+	white-space: nowrap;
+	flex-wrap: nowrap;
+	justify-content: space-between;
+	padding: 0 16px;
+
 }
+
+/* .reel-header::before,
+.reel-header::after {
+	content: "";
+} */
+
+
+
+.header-sections {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: small;
+	font-weight: 100;
+
+}
+
+.not-clicked {
+	opacity: 0.5;
+}
+
+
+
+
 
 /* Footer */
 
